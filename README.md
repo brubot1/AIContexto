@@ -1,4 +1,10 @@
 🚀 Como Criar um Comando Global no Termux
+Ideal para:
+• análise de projetos
+• geração de contexto para IA
+• documentação automática
+• scanners de código
+• automação no Termux
 
 Esse tutorial mostra como transformar um script em um comando global, funcionando em qualquer pasta do sistema.
 
